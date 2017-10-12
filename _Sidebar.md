@@ -1,30 +1,6 @@
-# ログイン機能
-[[ログイン機能]]
-
-[[Browser benefits]]
-
-[[Features]]
-
-[[Examples]]
-
-# Test design
-[[Interfaces]]
-
-[[XML specification]]
-
-[[Test_create tool]]
-
-[[Pooling tests]]
-
-# Running a test
-[[Local test]]
-
-[[Remote test]]
-
-[[Sample rate]]
-
-# Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
+# [[はじめに]]
+# [[ログイン機能]]
+# [[クラウドファンディングの企画をたてる機能]]
+# [[企画を応援する機能 ]]
+# [[アクティビティ機能]]
+# [[プロフィール機能]]
